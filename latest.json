@@ -1,0 +1,16 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-17",
+  "notes": [
+    "Erste Testversion für Windows",
+    "Feedback mit Taste F8: Screenshot, Text und auf Wunsch der Spielstand gehen direkt an das Entwicklerteam",
+    "Updates beim Start: neue Versionen werden angeboten, der Spielstand bleibt erhalten",
+    "Alle zwölf Klassen mit Unterklassen, Talenten und Zaubern nach SRD 5.2",
+    "Neuer Charakter-Editor in sechs Schritten, mit Hintergründen und weiblicher Figur",
+    "Speichern jederzeit über das Pausemenü, auch in der Ruine"
+  ],
+  "sha256": "0730ececdadb7e946a8bd5577f25a763e5cc09bb9f9203260ddcaaa979922a09",
+  "html": "game/index-0.4.0.html",
+  "shell": "1.0.0",
+  "minShell": "1.0.0"
+}
