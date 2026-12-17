@@ -2,7 +2,7 @@
 
 Ein kleines 2D-Fantasy-Abenteuer mit rundenbasierten Kämpfen. Das hier ist eine **Testversion** für Freunde: Danke, dass du mitspielst!
 
-Aktuelle Version: **0.4.0** (2026-12-17)
+Aktuelle Version: **0.4.1** (2026-12-17)
 
 ## Download
 
@@ -25,14 +25,9 @@ Drück jederzeit **F8**. Das Spiel macht einen Screenshot, pausiert und öffnet 
 
 Beim Start prüft das Spiel, ob es eine neue Version gibt, und fragt, ob es sie laden soll. Dein Spielstand bleibt dabei erhalten.
 
-## Neu in Version 0.4.0
+## Neu in Version 0.4.1
 
-- Erste Testversion für Windows
-- Feedback mit Taste F8: Screenshot, Text und auf Wunsch der Spielstand gehen direkt an das Entwicklerteam
-- Updates beim Start: neue Versionen werden angeboten, der Spielstand bleibt erhalten
-- Alle zwölf Klassen mit Unterklassen, Talenten und Zaubern nach SRD 5.2
-- Neuer Charakter-Editor in sechs Schritten, mit Hintergründen und weiblicher Figur
-- Speichern jederzeit über das Pausemenü, auch in der Ruine
+- Feedback (F8) wird im Hintergrund gesendet: Das Fenster schließt sofort, unten rechts erscheint eine kurze Bestätigung
 
 ---
 
