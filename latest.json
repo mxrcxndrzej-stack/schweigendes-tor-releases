@@ -1,11 +1,12 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-17",
   "notes": [
-    "Feedback (F8) wird im Hintergrund gesendet: Das Fenster schließt sofort, unten rechts erscheint eine kurze Bestätigung"
+    "Das Spielbild sitzt jetzt beim Start richtig im Fenster, auch auf großen Bildschirmen und mit Windows-Skalierung",
+    "Fenstergröße ändern passt das Bild sofort an"
   ],
-  "sha256": "8f4efef64c3cd3cd04f0239f8addcd202aa4df2052b480293122f32605c27184",
-  "html": "game/index-0.4.1.html",
+  "sha256": "5fde0d9bc950e5bdf0c4d4439b9e3fa86c2764e794a0f0252edb8ae2603856a6",
+  "html": "game/index-0.4.2.html",
   "shell": "1.0.0",
   "minShell": "1.0.0"
 }
