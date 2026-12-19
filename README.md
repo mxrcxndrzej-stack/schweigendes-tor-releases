@@ -2,7 +2,7 @@
 
 Ein kleines 2D-Fantasy-Abenteuer mit rundenbasierten Kämpfen. Das hier ist eine **Testversion** für Freunde: Danke, dass du mitspielst!
 
-Aktuelle Version: **0.4.2** (2026-12-17)
+Aktuelle Version: **0.5.0** (2026-12-19)
 
 ## Download
 
@@ -25,10 +25,28 @@ Drück jederzeit **F8**. Das Spiel macht einen Screenshot, pausiert und öffnet 
 
 Beim Start prüft das Spiel, ob es eine neue Version gibt, und fragt, ob es sie laden soll. Dein Spielstand bleibt dabei erhalten.
 
-## Neu in Version 0.4.2
+## Neu in Version 0.5.0
 
-- Das Spielbild sitzt jetzt beim Start richtig im Fenster, auch auf großen Bildschirmen und mit Windows-Skalierung
-- Fenstergröße ändern passt das Bild sofort an
+- Kapitel 1: Der Nebelforst. Ein neues Gebiet mit Nebel, Moor, Spinnenhöhle und Hexenhain, dazu Brams heimliche Zeichen am Weg
+- Zwei Begleiter: Fenja, Druidin mit spitzer Zunge, und Ser Humbert, ein Ritter, der eine Woche lang eine Kröte war
+- Vertrauen: Was du in Gesprächen sagst, gefällt deinen Begleitern oder eben nicht
+- Lager: Bei einer langen Rast schlagt ihr ein Lager auf, mit Gesprächen am Feuer und einer gemeinsamen Truhe
+- Ruß, die schwarze Katze, führt euch durch den Nebel
+- Neue Gegner: Zweigplagen, Riesenspinnen, Irrlichter, Wildschweine und die Grüne Vettel
+- Händler Fennick mit zwei Nebenaufgaben
+- Gruppenmenü: Mit F (am Controller Y) wechselst du zwischen den Figuren, für Ausrüstung, Zauber und Stufenaufstieg
+- Stufenaufstieg übersichtlicher, neue Zauber wählst du direkt dabei aus
+- Reaktionen, die Zauberplätze oder Einsätze kosten, fragen immer erst nach
+- Auswahllisten in Gesprächen haben einen dunklen Hintergrund und bleiben ganz im Bild
+- Kämpfe in der Gruppe: bis zu drei Figuren, jede handelt nach ihrer Initiative
+- Begleiter selbst steuern oder automatisch kämpfen lassen (Einstellungen)
+- Neue Zugleiste oben: wer ist dran, wer kommt danach, mit Lebensbalken
+- Gegner verraten ihr Ziel nicht mehr, nur ein sichtbares Ausholen
+- Nach dem Update erscheint im Hauptmenü der Hinweis, einmal ganz neu anzufangen
+- Jede Klasse hat jetzt vier Unterklassen zur Wahl (die SRD-Unterklasse und drei eigene), gewählt beim Aufstieg auf Stufe 3
+- Neue Schauerliche Anrufungen für den Hexenmeister, darunter Pakt der Kette, Teufelssicht, Jenseitiger Sprung und Aufsteigender Schritt
+- Begleitwesen kämpfen mit: Tiergefährte (Wolf, Falke oder Eber), Feuergeist, Schattenrabe, Geister besiegter Gegner
+- Gruppenanzeige im Kampf: Zustände gut lesbar neben dem Namen, nichts wird mehr abgeschnitten
 
 ---
 
